@@ -1,1 +1,1 @@
-Welcome to the BallBoiV5 wiki!
+Here you will find the articles
