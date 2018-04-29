@@ -3,28 +3,18 @@ Article 2 – Localization
 ![](https://github.com/J-Egeberg/BallBoiV5/blob/master/localization.png)
 
 
-It is getting hard to find a country that doesnt use android. 
-Android is found in a thousand of different platforms in every corner of the world. 
-Because of the extreme need and use of android devices, 
-one might assume that it would be a good idea to implement multiple languages so it would be more enjoyable and usable for multiple clients.
+It is getting hard to find a country that doesn't use android. Android is found in a thousand of different platforms in every corner of the world. Because of the extreme need and use of android devices, one might assume that it would be a good idea to implement multiple languages so it would be more enjoyable and usable for multiple clients.
 
-To ensure, that the application, that you are making, reaches the most audience, 
-you will want to enable localization.
+To ensure, that the application, that you are making, reaches the most audience, you will want to enable localization.
 
-What is Localization?
+**What is Localization?**
 
-Localization handles all your media including, audio, text, currency, numbers,
-and converts it to the native language, that you are currently residing in. 
-Localization is an extremely important part of modern app design. It is crucial for every app today that is supports localization.
+Localization handles all your media including, audio, text, currency, numbers, and converts it to the native language, that you are currently residing in. Localization is an extremely important part of modern app design. It is crucial for every app today that is supports localization.
 
-Localization enables the apps within the mobile device to realize which country it is in via the settings within your phone.
-So if you swich your language within your phone from english to danish, localization would take all the apps "Resources" and "translate" the overall language in the app.
+Localization enables the apps within the mobile device to realize which country it is in via the settings within your phone. So if you switch your language within your phone from English to Danish, localization would take all the apps "Resources" and "translate" the overall language in the app.
 
 Localization works the way that the programmer has a lot of resources that covers all the info and data within the app.
-The programmer "hardcodes" info into each of theese resources and translates them himself into whatever languages he would like to add to his app.
-The was localization swaps between them is by naming the file folders corespondly to the country code of whatever language he is writing in.
-F. ex this could be done with pictures aswell. So if you make a DK folder you could implement a danish flag,
-and if you had an Eng folder you could implement an english flag.
+The programmer "hard codes" info into each of these resources and translates them himself into whatever languages he would like to add to his app. The was localization swaps between them is by naming the file folders correspondingly to the country code of whatever language he is writing in. For example, this could be done with pictures as well. So if you make a Danish folder you could implement a danish flag, and if you had an Eng folder you could implement an English flag.
 
 These resources are the main topic in localization.
 
