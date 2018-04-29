@@ -38,7 +38,7 @@ Purpose
 
 It's very efficient to make use of localization, especially if u want your application to make it across,
 the world. Every nation has a different language and by using localization in your android application, you
-make sure, that the default language is being set correctly, depending on your current location.
+make sure, that the default language is being set correctly, depending on your current location. All you have to do, is to set the language, accordingly in your phones settings.
 
 advantages
 
