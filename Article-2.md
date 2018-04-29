@@ -3,7 +3,7 @@ Article 2 – Localization
 ![](https://github.com/J-Egeberg/BallBoiV5/blob/master/localization.png)
 
 
-It is getting har to find a country that doesnt use android. 
+It is getting hard to find a country that doesnt use android. 
 Android is found in a thousand of different platforms in every corner of the world. 
 Because of the extreme need and use of android devices, 
 one might assume that it would be a good idea to implement multiple languages so it would be more enjoyable and usable for multiple clients.
