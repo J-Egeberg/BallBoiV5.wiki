@@ -1,4 +1,8 @@
+This Article is created by Casper Gross Larsen and Jens Egeberg Rasmussen. By reading this article you will learn about localization and the use of this in our own little school project.
+
 Article 2 – Localization
+
+
 
 ![](https://github.com/J-Egeberg/BallBoiV5/blob/master/localization.png)
 
