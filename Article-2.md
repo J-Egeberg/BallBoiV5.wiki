@@ -1,5 +1,7 @@
 Article 2 – Localization
 
+![](https://github.com/J-Egeberg/BallBoiV5/blob/master/localization.png)
+
 
 It is getting har to find a country that doesnt use android. 
 Android is found in a thousand of different platforms in every corner of the world. 
