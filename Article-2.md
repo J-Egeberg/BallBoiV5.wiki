@@ -50,10 +50,6 @@ placed two flags. One is used for converting resources into danish and the other
 
 
 
-How did we do it?
-
-Evaluation?
-
 Although it is going to be a minor feature in our application, (We're only deploying it with native danish & english language) it has really been a useful feature. It's very beneficial and easens the user experience a lot. If we were to target specific countries around the globe, it would require a lot more work. We believe it is sufficient to deploy it in english & danish, since it targets the majority of the population around the globe.
 
-Conclusion?
+
