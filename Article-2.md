@@ -30,17 +30,13 @@ When you write your app, you create default and alternative resources for your a
 When users run your app, the Android system selects which resources to load, based upon the device's locale. 
 To create resources, you place files within specially named subdirectories of the project's res/ directory.
 
-Purpose
+**Purpose**
 
 It's very efficient to make use of localization, especially if u want your application to make it across,
 the world. Every nation has a different language and by using localization in your android application, you
 make sure, that the default language is being set correctly, depending on your current location. All you have to do, is to set the language, accordingly in your phones settings.
 
-advantages
-
-alternatives?
-
-Why use it in our app?
+**Why use it in our app?**
 
 In our application, we decided to make use of the localization. In our res folder in the project folder, we have
 placed two flags. One is used for converting resources into danish and the other is the default english language. 
