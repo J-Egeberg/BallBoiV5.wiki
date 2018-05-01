@@ -1,6 +1,6 @@
 This Article is created by Casper Gross Larsen and Jens Egeberg Rasmussen. By reading this article you will learn about localization and the use of this in our own little school project.
 
-Article 2 – Localization
+**Article 2 – Localization**
 
 
 
